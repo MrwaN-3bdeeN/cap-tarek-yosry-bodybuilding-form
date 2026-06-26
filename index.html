@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0, user-scalable=yes" name="viewport"/>
+<meta content="#0A0A0A" name="theme-color"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<title>استمارة العميل - Cap. Tarek Yosry</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&amp;family=Montserrat:wght@700;900&amp;display=swap" rel="stylesheet"/>
+
+<link href="style.css" rel="stylesheet"/></head>
+<body>
+<!-- ══════════════ HEADER ══════════════ -->
+<div class="header">
+<div class="logo-wrap">
+<img class="logo-img" src="logo.png" alt="Logo">
+<div class="logo-text-wrap">
+<div class="logo-name-en">CAP. <span>TAREK</span> YOSRY</div>
+<div class="logo-title-ar">مدرب لياقة بدنية</div>
+<span class="logo-phone">01125710269</span>
+</div>
+</div>
+<div class="header-divider"></div>
+<h1>استمارة تقييم العميل</h1>
+<p>يرجى ملء جميع البيانات بدقة لضمان أفضل خطة مناسبة لك</p>
+</div>
+<!-- ══════════════ PROGRESS ══════════════ -->
+<div class="progress-wrap">
+<div class="progress-steps">
+<div class="step-dot active" id="dot-0"></div>
+<div class="step-dot" id="dot-1"></div>
+<div class="step-dot" id="dot-2"></div>
+<div class="step-dot" id="dot-3"></div>
+<div class="step-dot" id="dot-4"></div>
+<div class="step-dot" id="dot-5"></div>
+</div>
+<div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+<div class="progress-label" id="progressLabel">خطوة 1 من 6</div>
+</div>
+<!-- ══════════════ SEC 1: البيانات الأساسية ══════════════ -->
+<div class="section active" id="sec-0">
+<div class="section-header">
+<div class="section-num">01 / 06</div>
+<div class="section-title">البيانات الأساسية</div>
+</div>
+<div class="fields">
+<div class="field">
+<label>الاسم الكامل</label>
+<input id="name" placeholder="أدخل اسمك هنا" type="text"/>
+</div>
+<div class="two-col">
+<div class="field">
+<label>العمر</label>
+<input id="age" max="90" min="10" placeholder="سنة" type="number"/>
+</div>
+<div class="field">
+<label>الطول (سم)</label>
+<input id="height" max="250" min="100" placeholder="سم" type="number"/>
+</div>
+</div>
+<div class="two-col">
+<div class="field">
+<label>الوزن الحالي (كجم)</label>
+<input id="weight_current" placeholder="كجم" step="0.1" type="number"/>
+</div>
+<div class="field">
+<label>الوزن المستهدف (كجم)</label>
+<input id="weight_target" placeholder="كجم" step="0.1" type="number"/>
+</div>
+</div>
+<div class="two-col">
+<div class="field">
+<label>رقم التواصل</label>
+<input dir="ltr" id="phone" placeholder="01xxxxxxxxx" type="tel"/>
+</div>
+<div class="field">
+<label>تاريخ بدء الخطة</label>
+<input id="start_date" type="date"/>
+</div>
+</div>
+<div class="field">
+<label>نوع النظام المطلوب</label>
+<div style="background: rgba(201,168,76,0.08); border: 1px solid rgba(201,168,76,0.3); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; font-size: 13px; color: var(--gold); font-weight: 600; text-align: center;">
+        👆 اختر أحد الخيارات أدناه بالضغط عليها (اختياري)
+      </div>
+<div class="options-group" id="plan-group">
+<div class="option-btn" onclick="selectOne(this,'plan-group')">🥗 نظام غذائي فقط</div>
+<div class="option-btn" onclick="selectOne(this,'plan-group')">🥗🏠 نظام غذائي + تمرين منزلي</div>
+<div class="option-btn" onclick="selectOne(this,'plan-group')">🥗🏋️ نظام غذائي + جيم</div>
+</div>
+</div>
+</div>
+<div class="nav-wrap">
+<button class="btn btn-primary" onclick="goNext(0)">التالي ←</button>
+</div>
+</div>
+<!-- ══════════════ SEC 2: الهدف الأساسي ══════════════ -->
+<div class="section" id="sec-1">
+<div class="section-header">
+<div class="section-num">02 / 06</div>
+<div class="section-title">الهدف الأساسي</div>
+</div>
+<div class="fields">
+<div class="field">
+<label>اختر هدفك الرئيسي</label>
+<div class="options-group" id="goal-group">
+<div class="option-btn" onclick="selectOne(this,'goal-group')">تنشيف</div>
+<div class="option-btn" onclick="selectOne(this,'goal-group')">تضخيم</div>
+<div class="option-btn" onclick="selectOne(this,'goal-group')">إعادة تركيب الجسم</div>
+<div class="option-btn" onclick="selectOne(this,'goal-group')">تحسين الأداء</div>
+<div class="option-btn" onclick="selectOne(this,'goal-group')">لياقة عامة</div>
+</div>
+</div>
+<div class="field">
+<label>المدة الزمنية المتوقعة</label>
+<div class="options-group" id="duration-group">
+<div class="option-btn" onclick="selectOne(this,'duration-group')">شهر</div>
+<div class="option-btn" onclick="selectOne(this,'duration-group')">3 أشهر</div>
+<div class="option-btn" onclick="selectOne(this,'duration-group')">6 أشهر</div>
+<div class="option-btn" onclick="selectOne(this,'duration-group')">سنة</div>
+</div>
+</div>
+<div class="field">
+<label>مستوى الخبرة في التدريب</label>
+<div class="options-group" id="exp-group">
+<div class="option-btn" onclick="selectOne(this,'exp-group')">مبتدئ</div>
+<div class="option-btn" onclick="selectOne(this,'exp-group')">متوسط</div>
+<div class="option-btn" onclick="selectOne(this,'exp-group')">متقدم</div>
+</div>
+</div>
+</div>
+<div class="nav-wrap">
+<button class="btn btn-secondary" onclick="goPrev(1)">→ رجوع</button>
+<button class="btn btn-primary" onclick="goNext(1)">التالي ←</button>
+</div>
+</div>
+<!-- ══════════════ SEC 3: النشاط اليومي ══════════════ -->
+<div class="section" id="sec-2">
+<div class="section-header">
+<div class="section-num">03 / 06</div>
+<div class="section-title">النشاط اليومي</div>
+</div>
+<div class="fields">
+<div class="field">
+<label>عدد الخطوات اليومية التقريبي</label>
+<input id="steps" placeholder="مثال: 5000" type="number"/>
+</div>
+<div class="field">
+<label>طبيعة العمل</label>
+<div class="options-group" id="work-group">
+<div class="option-btn" onclick="selectOne(this,'work-group')">مكتبي</div>
+<div class="option-btn" onclick="selectOne(this,'work-group')">متوسط الحركة</div>
+<div class="option-btn" onclick="selectOne(this,'work-group')">شغل بدني</div>
+</div>
+</div>
+<div class="two-col">
+<div class="field">
+<label>ساعات النوم</label>
+<input id="sleep" max="24" min="1" placeholder="مثال: 7" type="number"/>
+</div>
+<div class="field">
+<label>كمية المياه (لتر)</label>
+<input id="water" placeholder="مثال: 2" step="0.5" type="number"/>
+</div>
+</div>
+<div class="field">
+<label>التدخين</label>
+<div class="options-group" id="smoke-group">
+<div class="option-btn" onclick="selectOne(this,'smoke-group')">لا أدخن</div>
+<div class="option-btn" onclick="selectOne(this,'smoke-group')">مدخن</div>
+<div class="option-btn" onclick="selectOne(this,'smoke-group')">أحياناً</div>
+</div>
+</div>
+</div>
+<div class="nav-wrap">
+<button class="btn btn-secondary" onclick="goPrev(2)">→ رجوع</button>
+<button class="btn btn-primary" onclick="goNext(2)">التالي ←</button>
+</div>
+</div>
+<!-- ══════════════ SEC 4: التاريخ الصحي ══════════════ -->
+<div class="section" id="sec-3">
+<div class="section-header">
+<div class="section-num">04 / 06</div>
+<div class="section-title">التاريخ الصحي</div>
+</div>
+<div class="fields">
+<div class="field">
+<label>إصابات سابقة</label>
+<textarea id="injuries" placeholder="اذكر أي إصابات سابقة أو اكتب: لا يوجد"></textarea>
+</div>
+<div class="field">
+<label>مشاكل في الظهر / الركبة / الكتف</label>
+<textarea id="joints" placeholder="اذكر التفاصيل إن وجدت أو اكتب: لا يوجد"></textarea>
+</div>
+<div class="field">
+<label>ضغط / سكر / غدة درقية</label>
+<div class="options-group" id="chronic-group">
+<div class="option-btn" onclick="selectMulti(this)">ضغط</div>
+<div class="option-btn" onclick="selectMulti(this)">سكر</div>
+<div class="option-btn" onclick="selectMulti(this)">غدة درقية</div>
+<div class="option-btn" onclick="selectMulti(this)">لا يوجد</div>
+</div>
+</div>
+<div class="field">
+<label>أدوية حالية</label>
+<input id="medications" placeholder="اذكر الأدوية أو اكتب: لا يوجد" type="text"/>
+</div>
+<div class="field">
+<label>حساسية من أطعمة معينة</label>
+<input id="allergies" placeholder="مثال: لاكتوز، جلوتين... أو لا يوجد" type="text"/>
+</div>
+<div class="two-col">
+<div class="field">
+<label>مشاكل في الهضم</label>
+<div class="options-group" id="digest-group">
+<div class="option-btn" onclick="selectOne(this,'digest-group')">لا</div>
+<div class="option-btn" onclick="selectOne(this,'digest-group')">نعم</div>
+</div>
+</div>
+<div class="field">
+<label>جودة النوم</label>
+<select id="sleep_quality">
+<option disabled="" selected="" value="">اختر...</option>
+<option>ممتازة</option>
+<option>جيدة</option>
+<option>متوسطة</option>
+<option>سيئة</option>
+</select>
+</div>
+</div>
+<div class="field">
+<label>مستوى التوتر اليومي</label>
+<div class="options-group" id="stress-group">
+<div class="option-btn" onclick="selectOne(this,'stress-group')">منخفض</div>
+<div class="option-btn" onclick="selectOne(this,'stress-group')">متوسط</div>
+<div class="option-btn" onclick="selectOne(this,'stress-group')">مرتفع</div>
+<div class="option-btn" onclick="selectOne(this,'stress-group')">مرتفع جداً</div>
+</div>
+</div>
+</div>
+<div class="nav-wrap">
+<button class="btn btn-secondary" onclick="goPrev(3)">→ رجوع</button>
+<button class="btn btn-primary" onclick="goNext(3)">التالي ←</button>
+</div>
+</div>
+<!-- ══════════════ SEC 5: القياسات ══════════════ -->
+<div class="section" id="sec-4">
+<div class="section-header">
+<div class="section-num">05 / 06</div>
+<div class="section-title">القياسات الجسمية</div>
+</div>
+<div class="fields">
+<table class="meas-table">
+<thead>
+<tr><th>المنطقة</th><th>القياس</th></tr>
+</thead>
+<tbody>
+<tr><td>الوزن (كجم)</td><td><input id="m_weight" placeholder="—" step="0.1" type="number"/></td></tr>
+<tr><td>الخصر (سم)</td><td><input id="m_waist" placeholder="—" type="number"/></td></tr>
+<tr><td>الصدر (سم)</td><td><input id="m_chest" placeholder="—" type="number"/></td></tr>
+<tr><td>الذراع (سم)</td><td><input id="m_arm" placeholder="—" type="number"/></td></tr>
+<tr><td>الفخذ (سم)</td><td><input id="m_thigh" placeholder="—" type="number"/></td></tr>
+<tr><td>الأرداف (سم)</td><td><input id="m_hips" placeholder="—" type="number"/></td></tr>
+</tbody>
+</table>
+</div>
+<div class="nav-wrap">
+<button class="btn btn-secondary" onclick="goPrev(4)">→ رجوع</button>
+<button class="btn btn-primary" onclick="goNext(4)">التالي ←</button>
+</div>
+</div>
+<!-- ══════════════ SEC 6: الصور + إرسال ══════════════ -->
+<div class="section" id="sec-5">
+<div class="section-header">
+<div class="section-num">06 / 06</div>
+<div class="section-title">الصور والملاحظات</div>
+</div>
+<div class="fields">
+<div class="photo-note">
+<strong style="color:var(--gold);">يرجى إرسال الصور التالية عبر واتساب بعد إرسال الاستمارة:</strong>
+<div class="photo-badges">
+<div class="photo-badge">📷 أمامية</div>
+<div class="photo-badge">📷 جانبية</div>
+<div class="photo-badge">📷 خلفية</div>
+</div>
+<div style="margin-top:10px; font-size:12px;">✅ إضاءة ثابتة  |  ✅ نفس الوضعية أسبوعياً</div>
+</div>
+<div class="field">
+<label>ملاحظات إضافية</label>
+<textarea id="notes" placeholder="أي معلومات إضافية تريد مشاركتها مع المدرب..."></textarea>
+</div>
+</div>
+<div class="nav-wrap">
+<button class="btn btn-secondary" onclick="goPrev(5)">→ رجوع</button>
+<button class="btn btn-primary" onclick="submitForm()">✅ إرسال الاستمارة</button>
+</div>
+</div>
+<!-- ══════════════ SUCCESS ══════════════ -->
+<div class="success-screen" id="successScreen">
+<div class="success-icon">🏆</div>
+<h2>تم الإرسال بنجاح!</h2>
+<p>شكراً لك، سيتواصل معك كابتن طارق قريباً لبدء رحلتك</p>
+</div>
+<!-- ══════════════ FOOTER ══════════════ -->
+<div class="footer-sig">
+<div class="footer-divider"></div>
+<div class="footer-name-ar">كابتن طارق يسري</div>
+<div class="footer-name-en">CAP. <span>TAREK</span> YOSRY</div>
+<div class="footer-phone">01125710269</div>
+</div>
+
+<script src="script.js"></script></body>
+</html>
